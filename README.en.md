@@ -43,7 +43,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["Every day<br>around 00:07 UTC"] --> B{"New week's chart<br>on Billboard JAPAN?"}
+    A["Every day<br>around 00:17 UTC"] --> B{"New week's chart<br>on Billboard JAPAN?"}
     B -->|Yes| C["Find the songs<br>on Qobuz"] --> D["Replace the<br>playlist contents"]
     B -->|No| E["Do nothing"]
     classDef auto fill:#dcfce7,stroke:#16a34a,color:#14532d
@@ -137,7 +137,7 @@ In your repository, go to Settings → Secrets and variables → Actions → "Ne
 2. Select "chart" in the list on the left, then press "Run workflow" → the green "Run workflow"
 3. Wait until it finishes. If "Billboard JAPAN Hot 100" and "Billboard US Hot 100" appear on Qobuz, setup is complete
 
-From then on, it checks once a day (around 00:07 UTC, 09:07 in Japan) and replaces the contents only when a new week's chart is out.
+From then on, it checks once a day (around 00:17 UTC, 09:17 in Japan) and replaces the contents only when a new week's chart is out.
 
 ## Usage
 
