@@ -36,7 +36,7 @@ uv run pytest
 | `ci.yml` | PR | テスト（Ubuntu の Python 3.12・3.13、Windows の 3.13） |
 | `security.yml` | PR・main・毎週 | 秘密情報の漏れ（check-leaks・gitleaks）と依存の脆弱性（OSV-Scanner） |
 | `release.yml` | main への push | `pyproject.toml` の `version` の Release が無ければ、テストしてタグと Release を作る |
-| `chart.yml` | 毎日 0:17 UTC・手動 | JP と US のチャートの同期。Secrets が無ければ何もしない |
+| `chart.yml` | 毎日 0:17 UTC（実際は数時間〜半日遅れて動くことがある）・手動 | JP と US のチャートの同期。Secrets が無ければ何もしない |
 | `livefans.yml` | 手動 | 入力された URL のセトリからプレイリストを作る |
 
 - リリースするには、`pyproject.toml` の `version` を上げた PR を main にマージします。タグは手で作りません

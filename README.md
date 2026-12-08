@@ -41,7 +41,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["毎日 9 時ごろ"] --> B{"Billboard JAPAN に<br>新しい週の<br>チャートがある？"}
+    A["毎日 1 回<br>（9 時以降）"] --> B{"Billboard JAPAN に<br>新しい週の<br>チャートがある？"}
     B -->|はい| C["Qobuz で<br>曲を探す"] --> D["プレイリストを<br>入れ替える"]
     B -->|いいえ| E["何もしない"]
     classDef auto fill:#dcfce7,stroke:#16a34a,color:#14532d
@@ -135,7 +135,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\register-secrets.ps1
 2. 左の一覧から「chart」を選び、「Run workflow」→ 緑の「Run workflow」を押す
 3. 終わるまで待ちます。Qobuz に「Billboard JAPAN Hot 100」と「Billboard US Hot 100」ができていれば、設定は完了です
 
-あとは毎日 1 回（日本時間 9 時ごろ）自動で確かめ、チャートが新しい週になったときだけ中身を入れ替えます。
+あとは毎日 1 回（日本時間 9 時以降）自動で確かめ、チャートが新しい週になったときだけ中身を入れ替えます。GitHub の混み具合によって、動くのが 9 時より数時間〜半日ほど遅れることがあります。
 
 ## 使い方
 

@@ -29,6 +29,7 @@ Billboard のチャート（JAPAN Hot 100・US Hot 100）と LiveFans のセト�
 - billboard.com は利用規約（pmc.com/terms-of-use）で自動取得を禁じている。使わない。
 - LiveFans の robots.txt は `python-requests` の User-Agent を拒否している。独自の User-Agent を使う。セトリは `div.setBlock` の中の `table td` にあり、アンコールは `<strong>アンコール：</strong>`、メドレーは `p.medley` と `td.pcslmedley`。公演名は `h4.liveName2`。開催期間中は `div.notyet` の中に曲がある。2026-12 に見た 6 公演では、カバー曲の原曲のアーティストは表示されていなかった。
 - LiveFans のページの `table td`（class に `rnd`）は、曲順をわざと混ぜた一覧で、ブラウザでは非表示。正しい順は `jquery.setlist3.js` が別に取ってきて表示する。自動取得を防ぐ仕組みなので回り込まない。曲順は利用者がコピーしたセトリ（`--order`）から取る。曲名の下の `p.memo`（「〇〇 ソロ」「JP ver.」）は曲名に含めない。
+- GitHub の定期実行（schedule）は、このリポジトリでは予定より 10 時間ほど遅れて動くことがある（2026-12-08：chart は 0:17 UTC の予定が 10:58 UTC、security も約 10 時間半遅れ）。12/6・12/7 は、無効→有効や cron の変更で遅れて来るはずの実行を取り消した可能性がある（未確認）。動かないように見えても、まず丸 1 日待つ。
 - Qobuz の API は `https://www.qobuz.com/api.json/0.2`。ヘッダー `X-App-Id` と `X-User-Auth-Token`。プレイリストの曲の削除には、曲の ID ではなく `playlist_track_id` を使う。
 
 ## リリース
